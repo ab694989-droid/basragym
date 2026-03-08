@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Basra Gym | Phagwara Fitness Centre</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#0f0f0f;
+color:white;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+/* LOGO */
+
+.logo{
+border:2px solid #ff4d4d;
+padding:8px 16px;
+border-radius:8px;
+color:#ff4d4d;
+font-weight:bold;
+font-size:20px;
+background:rgba(255,77,77,0.08);
+
+box-shadow:
+0 0 12px rgba(255,77,77,0.35),
+0 4px 20px rgba(0,0,0,0.7);
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url("https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg");
+
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:600px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:14px 28px;
+background:#ff4d4d;
+border:none;
+border-radius:6px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+/* SECTIONS */
+
+.section{
+padding:70px 8%;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:30px;
+font-size:28px;
+}
+
+/* SERVICES */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+margin:12px 0;
+}
+
+.card p{
+padding:0 15px 20px;
+font-size:14px;
+}
+
+/* REVIEWS */
+
+.review-summary{
+margin-bottom:40px;
+}
+
+.review-summary h3{
+font-size:32px;
+color:#ff4d4d;
+}
+
+.carousel{
+overflow:hidden;
+position:relative;
+}
+
+.review-track{
+display:flex;
+gap:20px;
+width:max-content;
+
+animation:scrollReviews 45s linear infinite;
+}
+
+.review-card{
+width:260px;
+background:#1b1b1b;
+padding:20px;
+border-radius:10px;
+text-align:left;
+flex-shrink:0;
+}
+
+.review-card h4{
+color:#ff4d4d;
+margin-bottom:6px;
+}
+
+.review-card span{
+font-size:13px;
+color:#ccc;
+}
+
+@keyframes scrollReviews{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+/* HOURS */
+
+.hours{
+max-width:500px;
+margin:auto;
+background:#1b1b1b;
+border-radius:10px;
+padding:20px;
+}
+
+.hours table{
+width:100%;
+border-collapse:collapse;
+}
+
+.hours td{
+padding:10px;
+border-bottom:1px solid #333;
+font-size:14px;
+}
+
+.hours td:first-child{
+font-weight:bold;
+}
+
+/* CONTACT */
+
+.contact{
+max-width:500px;
+margin:auto;
+background:#1a1a1a;
+padding:30px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+padding:50px 8%;
+margin-top:60px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px;
+}
+
+footer h4{
+color:#ff4d4d;
+margin-bottom:10px;
+}
+
+footer p{
+color:#aaa;
+font-size:13px;
+}
+
+.bottom{
+text-align:center;
+margin-top:25px;
+font-size:12px;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Basra Gym</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#reviews">Reviews</a>
+<a href="#hours">Hours</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>Train Strong. Live Strong.</h2>
+
+<p>Modern equipment and motivating workouts in Phagwara.</p>
+
+<button class="btn" onclick="callGym()">Call Basra Gym</button>
+
+</section>
+
+<section id="about" class="section">
+
+<h2>About Basra Gym</h2>
+
+<p style="max-width:700px;margin:auto;">
+Basra Gym provides a powerful training environment with quality equipment and supportive coaching.
+</p>
+
+</section>
+
+<section id="services" class="section">
+
+<h2>Training Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg">
+<h3>Strength Training</h3>
+<p>Free weights and machines for muscle growth.</p>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg">
+<h3>Cardio Workouts</h3>
+<p>Treadmills and cardio equipment.</p>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg">
+<h3>Personal Training</h3>
+<p>Guidance from experienced trainers.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews" class="section">
+
+<h2>Member Reviews</h2>
+
+<div class="review-summary">
+<h3>⭐ 4.5 / 5 Rating</h3>
+<p>Based on 293 Google Reviews</p>
+</div>
+
+<div class="carousel">
+
+<div class="review-track">
+
+<!-- reviews -->
+
+<div class="review-card">
+<h4>Kalvir Basra</h4>
+<span>★★★★★</span>
+<p>Came to India for the first time and checked out Basra Champion Gym. Owner was welcoming.</p>
+</div>
+
+<div class="review-card">
+<h4>Grave Maple</h4>
+<span>★★★★☆</span>
+<p>Equipment improved a lot. Changing area needs improvement.</p>
+</div>
+
+<div class="review-card">
+<h4>Hardy Bains</h4>
+<span>★★★★☆</span>
+<p>Very good gym for all age groups with knowledgeable coach.</p>
+</div>
+
+<div class="review-card">
+<h4>Rudra Gera</h4>
+<span>★★★★☆</span>
+<p>Large gym with crossfit area and affordable fees.</p>
+</div>
+
+<div class="review-card">
+<h4>Amandeep Toora</h4>
+<span>★★★★★</span>
+<p>Fantastic gym with friendly environment.</p>
+</div>
+
+<div class="review-card">
+<h4>Deepak Kumar</h4>
+<span>★★★★★</span>
+<p>Awesome place for exercise and very good staff.</p>
+</div>
+
+<!-- duplicate for seamless loop -->
+
+<div class="review-card">
+<h4>Kalvir Basra</h4>
+<span>★★★★★</span>
+<p>Came to India for the first time and checked out Basra Champion Gym.</p>
+</div>
+
+<div class="review-card">
+<h4>Grave Maple</h4>
+<span>★★★★☆</span>
+<p>Equipment improved a lot. Changing area needs improvement.</p>
+</div>
+
+<div class="review-card">
+<h4>Hardy Bains</h4>
+<span>★★★★☆</span>
+<p>Very good gym with knowledgeable coach.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="hours" class="section">
+
+<h2>Business Hours</h2>
+
+<div class="hours">
+
+<table>
+
+<tr><td>Monday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Tuesday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Wednesday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Thursday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Friday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Saturday</td><td>5:00 AM – 10:00 PM</td></tr>
+<tr><td>Sunday</td><td>Closed</td></tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section id="contact" class="section">
+
+<h2>Contact Basra Gym</h2>
+
+<div class="contact">
+
+<p><b>Address</b></p>
+
+324 Guru Harkrishan Nagar<br>
+Banga Road, Phagwara<br>
+Punjab – 144401
+
+<br><br>
+
+<p><b>Phone</b></p>
+
++91 79-47104297
+
+<br><br>
+
+<button class="btn" onclick="callGym()">Call Now</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>Basra Gym</h4>
+<p>Helping people build strength and healthy lifestyles.</p>
+</div>
+
+<div>
+<h4>Quick Links</h4>
+<p>About</p>
+<p>Services</p>
+<p>Reviews</p>
+</div>
+
+<div>
+<h4>Location</h4>
+<p>Banga Road</p>
+<p>Phagwara, Punjab</p>
+</div>
+
+</div>
+
+<div class="bottom">
+© 2026 Basra Gym • All Rights Reserved
+</div>
+
+</footer>
+
+<script>
+
+function callGym(){
+window.location.href="tel:+917947104297";
+}
+
+</script>
+
+</body>
+</html>
